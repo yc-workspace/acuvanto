@@ -1,7 +1,7 @@
 {
   "ticker": "0052.TW",
   "yahooSymbol": "0052.TW",
-  "updatedAt": "2026-12-01T03:27:47.971Z",
+  "updatedAt": "2026-12-01T07:19:20.620Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [
@@ -37058,8 +37058,8 @@
       "open": 56.29999923706055,
       "high": 58,
       "low": 56.04999923706055,
-      "close": 58,
-      "volume": 14127731
+      "close": 57.04999923706055,
+      "volume": 23484276
     }
   ]
 }
