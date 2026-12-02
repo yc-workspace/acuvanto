@@ -1,7 +1,7 @@
 {
   "ticker": "GLD",
   "yahooSymbol": "GLD",
-  "updatedAt": "2026-12-02T00:33:06.814Z",
+  "updatedAt": "2026-12-02T06:37:11.645Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [],
@@ -44345,10 +44345,10 @@
     {
       "date": "2026-12-01",
       "open": 333.1700134277344,
-      "high": 334.7099914550781,
+      "high": 334.7200012207031,
       "low": 329.3999938964844,
       "close": 330.6199951171875,
-      "volume": 9361855
+      "volume": 9387500
     }
   ]
 }

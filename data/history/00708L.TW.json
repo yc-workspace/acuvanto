@@ -1,7 +1,7 @@
 {
   "ticker": "00708L.TW",
   "yahooSymbol": "00708L.TW",
-  "updatedAt": "2026-12-02T00:33:01.285Z",
+  "updatedAt": "2026-12-02T06:37:07.146Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [],
@@ -18037,6 +18037,14 @@
       "low": 54.20000076293945,
       "close": 54.25,
       "volume": 2901448
+    },
+    {
+      "date": "2026-12-02",
+      "open": 52.04999923706055,
+      "high": 52.75,
+      "low": 51.54999923706055,
+      "close": 52.75,
+      "volume": 4977170
     }
   ]
 }
