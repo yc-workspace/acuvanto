@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:27:10.771Z",
+  "updatedAt": "2026-12-03T00:25:50.761Z",
   "sourceWatchlistUpdatedAt": "2026-11-23T01:45:16.493Z",
   "quotes": {
     "2330.TW": {
@@ -7,7 +7,7 @@
       "prevClose": 2280,
       "change": 30,
       "changePct": 1.3157894736842104,
-      "volume": 29738013,
+      "volume": 28001046,
       "currency": "TWD",
       "exchangeName": "TAI",
       "asOf": "2026-12-02T05:30:02.000Z",
@@ -47,47 +47,47 @@
       "yahooSymbol": "00708L.TW"
     },
     "QQQM": {
-      "price": 275.85,
-      "prevClose": 270.8500061035156,
-      "change": 4.999993896484398,
-      "changePct": 1.8460379486103684,
-      "volume": 4194400,
+      "price": 274.35,
+      "prevClose": 275.8500061035156,
+      "change": -1.5000061035156023,
+      "changePct": -0.543775990692822,
+      "volume": 3535585,
       "currency": "USD",
       "exchangeName": "NGM",
-      "asOf": "2026-12-01T21:00:01.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "QQQM"
     },
     "IAUM": {
-      "price": 35.96,
-      "prevClose": 36.119998931884766,
-      "change": -0.15999893188476477,
-      "changePct": -0.44296494079773197,
-      "volume": 4130800,
+      "price": 36.49,
+      "prevClose": 35.959999084472656,
+      "change": 0.5300009155273457,
+      "changePct": 1.4738624277557266,
+      "volume": 1512080,
       "currency": "USD",
       "exchangeName": "PCX",
-      "asOf": "2026-12-01T21:00:00.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "IAUM"
     },
     "IYW": {
-      "price": 225.77,
-      "prevClose": 221.80999755859375,
-      "change": 3.9600024414062602,
-      "changePct": 1.785312873627429,
-      "volume": 1760700,
+      "price": 223.49,
+      "prevClose": 225.77000427246094,
+      "change": -2.2800042724609284,
+      "changePct": -1.009879182049978,
+      "volume": 692009,
       "currency": "USD",
       "exchangeName": "PCX",
-      "asOf": "2026-12-01T21:00:00.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "IYW"
     },
     "SCHG": {
-      "price": 33.43,
-      "prevClose": 32.93000030517578,
-      "change": 0.49999969482421847,
-      "changePct": 1.5183713640768806,
-      "volume": 9067800,
+      "price": 33.33,
+      "prevClose": 33.43000030517578,
+      "change": -0.10000030517578296,
+      "changePct": -0.29913342585372477,
+      "volume": 9195385,
       "currency": "USD",
       "exchangeName": "PCX",
-      "asOf": "2026-12-01T21:00:00.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "SCHG"
     },
     "00662.TW": {
@@ -102,14 +102,14 @@
       "yahooSymbol": "00662.TW"
     },
     "IBIT": {
-      "price": 34.19,
-      "prevClose": 32.91999816894531,
-      "change": 1.2700018310546852,
-      "changePct": 3.8578429577578968,
-      "volume": 50731600,
+      "price": 33.72,
+      "prevClose": 34.189998626708984,
+      "change": -0.4699986267089855,
+      "changePct": -1.3746669949902424,
+      "volume": 27721769,
       "currency": "USD",
       "exchangeName": "NGM",
-      "asOf": "2026-12-01T21:00:01.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "IBIT"
     },
     "00935.TW": {
@@ -124,14 +124,14 @@
       "yahooSymbol": "00935.TW"
     },
     "VOO": {
-      "price": 679.33,
-      "prevClose": 672.8400268554688,
-      "change": 6.489973144531291,
-      "changePct": 0.9645640695400227,
-      "volume": 14126400,
+      "price": 679.17,
+      "prevClose": 679.3300170898438,
+      "change": -0.16001708984379093,
+      "changePct": -0.023555133119140252,
+      "volume": 18033363,
       "currency": "USD",
       "exchangeName": "PCX",
-      "asOf": "2026-12-01T21:00:00.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "VOO"
     },
     "0050.TW": {
@@ -146,69 +146,69 @@
       "yahooSymbol": "0050.TW"
     },
     "QQQ": {
-      "price": 670.01,
-      "prevClose": 658.1500244140625,
-      "change": 11.859975585937491,
-      "changePct": 1.8020170395794157,
-      "volume": 49751600,
+      "price": 666.26,
+      "prevClose": 670.010009765625,
+      "change": -3.750009765625009,
+      "changePct": -0.5596945882848516,
+      "volume": 35570387,
       "currency": "USD",
       "exchangeName": "NGM",
-      "asOf": "2026-12-01T21:00:01.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "QQQ"
     },
     "GLD": {
-      "price": 330.62,
-      "prevClose": 332.1499938964844,
-      "change": -1.5299938964843705,
-      "changePct": -0.4606334260422109,
-      "volume": 9387500,
+      "price": 335.41,
+      "prevClose": 330.6199951171875,
+      "change": 4.790004882812525,
+      "changePct": 1.4487946747185447,
+      "volume": 7780562,
       "currency": "USD",
       "exchangeName": "PCX",
-      "asOf": "2026-12-01T21:00:00.000Z",
+      "asOf": "2026-12-02T21:00:00.000Z",
       "yahooSymbol": "GLD"
     }
   },
   "fxRates": {
     "AUD": {
-      "rate": 21.855,
-      "prevClose": 21.749103546142578,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 21.85,
+      "prevClose": 21.796680450439453,
+      "asOf": "2026-12-03T00:21:32.000Z",
       "yahooSymbol": "AUDTWD=X"
     },
     "CNY": {
-      "rate": 4.9569,
-      "prevClose": 4.9455,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 4.9529,
+      "prevClose": 4.9535,
+      "asOf": "2026-12-03T00:01:31.000Z",
       "yahooSymbol": "CNYTWD=X"
     },
     "EUR": {
-      "rate": 35.842,
-      "prevClose": 35.78392028808594,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 35.763,
+      "prevClose": 35.72816848754883,
+      "asOf": "2026-12-03T00:21:32.000Z",
       "yahooSymbol": "EURTWD=X"
     },
     "GBP": {
-      "rate": 42.973,
-      "prevClose": 42.8730354309082,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 42.938,
+      "prevClose": 42.82785415649414,
+      "asOf": "2026-12-03T00:21:32.000Z",
       "yahooSymbol": "GBPTWD=X"
     },
     "HKD": {
-      "rate": 4.2112,
-      "prevClose": 4.197174072265625,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 4.2125,
+      "prevClose": 4.197244167327881,
+      "asOf": "2026-12-03T00:21:32.000Z",
       "yahooSymbol": "HKDTWD=X"
     },
     "JPY": {
-      "rate": 0.2026,
-      "prevClose": 0.20593500137329102,
-      "asOf": "2026-12-02T08:26:32.000Z",
+      "rate": 0.2028,
+      "prevClose": 0.20472000539302826,
+      "asOf": "2026-12-03T00:21:32.000Z",
       "yahooSymbol": "JPYTWD=X"
     },
     "USD": {
-      "rate": 32.96,
-      "prevClose": 32.87289810180664,
-      "asOf": "2026-12-02T08:27:07.000Z",
+      "rate": 32.961,
+      "prevClose": 32.9010009765625,
+      "asOf": "2026-12-03T00:25:36.000Z",
       "yahooSymbol": "USDTWD=X"
     }
   }
