@@ -1,7 +1,7 @@
 {
   "ticker": "00662.TW",
   "yahooSymbol": "00662.TW",
-  "updatedAt": "2026-12-04T05:04:39.779Z",
+  "updatedAt": "2026-12-04T05:07:06.488Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [
@@ -20434,8 +20434,8 @@
       "open": 23.290000915527344,
       "high": 23.3700008392334,
       "low": 22.8700008392334,
-      "close": 22.950000762939453,
-      "volume": 13188902
+      "close": 22.940000534057617,
+      "volume": 13229462
     }
   ]
 }
