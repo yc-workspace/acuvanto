@@ -1,7 +1,7 @@
 {
   "ticker": "IBIT",
   "yahooSymbol": "IBIT",
-  "updatedAt": "2026-12-03T20:52:28.409Z",
+  "updatedAt": "2026-12-04T01:38:25.067Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [],
@@ -5813,14 +5813,6 @@
       "low": 33.46500015258789,
       "close": 33.720001220703125,
       "volume": 28300500
-    },
-    {
-      "date": "2026-12-03",
-      "open": 29.81999969482422,
-      "high": 31.11549949645996,
-      "low": 28.8799991607666,
-      "close": 29.560100555419922,
-      "volume": 262490309
     }
   ]
 }
