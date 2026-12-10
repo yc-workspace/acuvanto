@@ -1,7 +1,7 @@
 {
   "ticker": "IYW",
   "yahooSymbol": "IYW",
-  "updatedAt": "2026-12-09T23:55:41.105Z",
+  "updatedAt": "2026-12-10T05:18:19.446Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [
@@ -53440,10 +53440,10 @@
     {
       "date": "2026-12-09",
       "open": 215.9499969482422,
-      "high": 218.56500244140625,
+      "high": 218.57000732421875,
       "low": 213.4199981689453,
       "close": 217.77999877929688,
-      "volume": 595204
+      "volume": 596300
     }
   ]
 }
