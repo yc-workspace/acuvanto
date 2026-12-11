@@ -1,7 +1,7 @@
 {
   "ticker": "SCHG",
   "yahooSymbol": "SCHG",
-  "updatedAt": "2026-12-10T20:14:19.618Z",
+  "updatedAt": "2026-12-11T01:45:45.292Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [
@@ -34098,14 +34098,6 @@
       "low": 31.8700008392334,
       "close": 32.369998931884766,
       "volume": 9009000
-    },
-    {
-      "date": "2026-12-10",
-      "open": 32.08000183105469,
-      "high": 32.54499816894531,
-      "low": 31.399999618530273,
-      "close": 31.405000686645508,
-      "volume": 8632302
     }
   ]
 }
