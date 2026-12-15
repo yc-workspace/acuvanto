@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:01:46.129Z",
+  "updatedAt": "2026-12-15T06:04:13.206Z",
   "sourceWatchlistUpdatedAt": "2026-12-15T05:39:44.182Z",
   "quotes": {
     "2330.TW": {
@@ -206,9 +206,9 @@
       "yahooSymbol": "JPYTWD=X"
     },
     "USD": {
-      "rate": 33.099,
+      "rate": 33.14,
       "prevClose": 33.04439926147461,
-      "asOf": "2026-12-15T06:01:40.000Z",
+      "asOf": "2026-12-15T06:04:04.000Z",
       "yahooSymbol": "USDTWD=X"
     }
   }
