@@ -1,7 +1,7 @@
 {
   "ticker": "00635U.TW",
   "yahooSymbol": "00635U.TW",
-  "updatedAt": "2026-12-15T05:39:40.449Z",
+  "updatedAt": "2026-12-15T06:01:47.410Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [],
@@ -22828,7 +22828,7 @@
       "high": 37.95000076293945,
       "low": 37.5099983215332,
       "close": 37.91999816894531,
-      "volume": 1056836
+      "volume": 1080904
     }
   ]
 }
