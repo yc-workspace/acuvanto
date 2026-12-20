@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:41:06.938Z",
+  "updatedAt": "2026-12-20T21:55:42.330Z",
   "sourceWatchlistUpdatedAt": "2026-12-15T05:39:44.182Z",
   "quotes": {
     "2330.TW": {
@@ -182,9 +182,9 @@
       "yahooSymbol": "CNYTWD=X"
     },
     "EUR": {
-      "rate": 35.316,
-      "prevClose": 35.29066467285156,
-      "asOf": "2026-12-18T22:28:11.000Z",
+      "rate": 35.364,
+      "prevClose": 35.51765060424805,
+      "asOf": "2026-12-20T20:13:11.000Z",
       "yahooSymbol": "EURTWD=X"
     },
     "GBP": {
@@ -194,9 +194,9 @@
       "yahooSymbol": "GBPTWD=X"
     },
     "HKD": {
-      "rate": 4.2307,
+      "rate": 4.2309,
       "prevClose": 4.224946022033691,
-      "asOf": "2026-12-20T18:23:09.000Z",
+      "asOf": "2026-12-20T20:13:11.000Z",
       "yahooSymbol": "HKDTWD=X"
     },
     "JPY": {
@@ -208,7 +208,7 @@
     "USD": {
       "rate": 33.103,
       "prevClose": 33.098899841308594,
-      "asOf": "2026-12-20T17:55:55.000Z",
+      "asOf": "2026-12-20T19:45:35.000Z",
       "yahooSymbol": "USDTWD=X"
     }
   }
