@@ -1,7 +1,7 @@
 {
   "ticker": "00935.TW",
   "yahooSymbol": "00935.TW",
-  "updatedAt": "2026-12-21T05:01:39.996Z",
+  "updatedAt": "2026-12-21T06:30:17.517Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [],
@@ -6163,8 +6163,8 @@
       "open": 44.959999084472656,
       "high": 45.97999954223633,
       "low": 44.72999954223633,
-      "close": 45.81999969482422,
-      "volume": 5243829
+      "close": 45.84000015258789,
+      "volume": 6240734
     }
   ]
 }
