@@ -1,7 +1,7 @@
 {
   "ticker": "VOO",
   "yahooSymbol": "VOO",
-  "updatedAt": "2026-12-22T02:33:53.821Z",
+  "updatedAt": "2026-12-22T16:31:28.769Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [
@@ -32780,6 +32780,14 @@
       "low": 669.6699829101562,
       "close": 672.5,
       "volume": 14365000
+    },
+    {
+      "date": "2026-12-22",
+      "open": 670.1599731445312,
+      "high": 670.3200073242188,
+      "low": 667.2349853515625,
+      "close": 667.6199951171875,
+      "volume": 2790538
     }
   ]
 }

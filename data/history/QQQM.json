@@ -1,7 +1,7 @@
 {
   "ticker": "QQQM",
   "yahooSymbol": "QQQM",
-  "updatedAt": "2026-12-22T02:33:50.734Z",
+  "updatedAt": "2026-12-22T16:31:25.631Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [],
@@ -12445,6 +12445,14 @@
       "low": 277.1000061035156,
       "close": 279.2099914550781,
       "volume": 5616300
+    },
+    {
+      "date": "2026-12-22",
+      "open": 275.9620056152344,
+      "high": 275.9620056152344,
+      "low": 273.64990234375,
+      "close": 273.9599914550781,
+      "volume": 1185318
     }
   ]
 }
