@@ -1,7 +1,7 @@
 {
   "ticker": "0050.TW",
   "yahooSymbol": "0050.TW",
-  "updatedAt": "2026-12-23T01:03:38.593Z",
+  "updatedAt": "2026-12-23T06:48:47.079Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [
@@ -35188,6 +35188,14 @@
       "low": 89.5,
       "close": 90,
       "volume": 148765571
+    },
+    {
+      "date": "2026-12-23",
+      "open": 89.94999694824219,
+      "high": 90.19999694824219,
+      "low": 87.05000305175781,
+      "close": 87.05000305175781,
+      "volume": 180960103
     }
   ]
 }
