@@ -1,7 +1,7 @@
 {
   "ticker": "2330.TW",
   "yahooSymbol": "2330.TW",
-  "updatedAt": "2026-12-24T16:11:35.287Z",
+  "updatedAt": "2026-12-25T01:05:50.617Z",
   "exchangeTimezone": "Asia/Taipei",
   "gmtoffset": 28800,
   "splits": [
@@ -53714,6 +53714,14 @@
       "low": 2060,
       "close": 2065,
       "volume": 24032203
+    },
+    {
+      "date": "2026-12-24",
+      "open": 2100,
+      "high": 2140,
+      "low": 2095,
+      "close": 2120,
+      "volume": 13556200
     }
   ]
 }
