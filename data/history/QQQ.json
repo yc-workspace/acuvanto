@@ -1,7 +1,7 @@
 {
   "ticker": "QQQ",
   "yahooSymbol": "QQQ",
-  "updatedAt": "2026-12-25T01:05:56.119Z",
+  "updatedAt": "2026-12-25T16:18:04.528Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [
@@ -55948,6 +55948,14 @@
       "low": 666.3900146484375,
       "close": 677.260009765625,
       "volume": 30678500
+    },
+    {
+      "date": "2026-12-24",
+      "open": 679.0499877929688,
+      "high": 683.489990234375,
+      "low": 678.5399780273438,
+      "close": 680.8400268554688,
+      "volume": 18437100
     }
   ]
 }
