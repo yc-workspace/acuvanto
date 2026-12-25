@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:40:07.815Z",
+  "updatedAt": "2026-12-25T20:07:16.106Z",
   "sourceWatchlistUpdatedAt": "2026-12-21T05:01:57.446Z",
   "quotes": {
     "2330.TW": {
@@ -170,15 +170,15 @@
   },
   "fxRates": {
     "AUD": {
-      "rate": 21.503,
+      "rate": 21.5,
       "prevClose": 21.4941463470459,
-      "asOf": "2026-12-25T12:18:10.000Z",
+      "asOf": "2026-12-25T19:28:07.000Z",
       "yahooSymbol": "AUDTWD=X"
     },
     "CNY": {
-      "rate": 4.9423,
+      "rate": 4.9408,
       "prevClose": 4.9422,
-      "asOf": "2026-12-25T12:18:10.000Z",
+      "asOf": "2026-12-25T19:18:07.000Z",
       "yahooSymbol": "CNYTWD=X"
     },
     "EUR": {
@@ -188,15 +188,15 @@
       "yahooSymbol": "EURTWD=X"
     },
     "GBP": {
-      "rate": 42.276,
+      "rate": 42.269,
       "prevClose": 42.141517639160156,
-      "asOf": "2026-12-25T12:18:10.000Z",
+      "asOf": "2026-12-25T19:28:07.000Z",
       "yahooSymbol": "GBPTWD=X"
     },
     "HKD": {
-      "rate": 4.2146,
+      "rate": 4.2141,
       "prevClose": 4.218212127685547,
-      "asOf": "2026-12-25T12:18:10.000Z",
+      "asOf": "2026-12-25T19:38:08.000Z",
       "yahooSymbol": "HKDTWD=X"
     },
     "JPY": {
@@ -206,9 +206,9 @@
       "yahooSymbol": "JPYTWD=X"
     },
     "USD": {
-      "rate": 32.989,
+      "rate": 32.984,
       "prevClose": 33.0536994934082,
-      "asOf": "2026-12-25T11:49:49.000Z",
+      "asOf": "2026-12-25T19:11:36.000Z",
       "yahooSymbol": "USDTWD=X"
     }
   }
