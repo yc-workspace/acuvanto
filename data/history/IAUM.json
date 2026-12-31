@@ -1,7 +1,7 @@
 {
   "ticker": "IAUM",
   "yahooSymbol": "IAUM",
-  "updatedAt": "2026-12-31T11:24:06.222Z",
+  "updatedAt": "2026-12-31T17:00:22.321Z",
   "exchangeTimezone": "America/New_York",
   "gmtoffset": -18000,
   "splits": [],
@@ -11053,6 +11053,14 @@
       "low": 34.9900016784668,
       "close": 35.060001373291016,
       "volume": 3241100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 35.66999816894531,
+      "high": 35.79499816894531,
+      "low": 35.52000045776367,
+      "close": 35.625,
+      "volume": 1252978
     }
   ]
 }
